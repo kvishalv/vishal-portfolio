@@ -8,7 +8,7 @@ writing/        → essays page, with its own CSS; add new Substack essays here 
 llms.txt        → brief for AI agents; keep it in step with index.html
 404.html        → page for unknown paths (Cloudflare Pages returns it with status 404)
 styles.css      → home page and 404 styles
-script.js       → the refund drawing in part 3; `node script.js` runs its self-check
+script.js       → the refund drawing; `node script.js` runs its self-check
 favicon.svg     → monogram favicon
 robots.txt      → crawl rules, AI crawler rules and Content-Signal preferences
 sitemap.xml     → canonical URL list (update <lastmod> when content changes)

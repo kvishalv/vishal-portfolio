@@ -2,7 +2,7 @@
 // inside everything the API key can do (the cube). Plain SVG, no library.
 // ponytail: three.js skipped; 12 edges and a dot need ~40 lines of projection, and the same
 // SVG is the no-JS and reduced-motion fallback. Swap in WebGL only if the drawing needs shading.
-// Check the rules with: node redesign/js/fence.js
+// Check the rules with: node script.js
 
 var LIMIT = { amount: 50, undo: 40, match: 50 }; // example limits, 0..100 on each axis
 

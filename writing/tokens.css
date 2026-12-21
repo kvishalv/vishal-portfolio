@@ -9,10 +9,10 @@
   --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
   --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
   --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
-  --color-paper: oklch(96.5% 0.016 82); --color-paper-2: oklch(93.5% 0.02 80); --color-paper-3: oklch(89% 0.024 78);
-  --color-ink: oklch(17% 0.012 60); --color-ink-2: oklch(28% 0.014 60); --color-muted: oklch(49% 0.014 65);
-  --color-rule: oklch(80% 0.018 75); --color-rule-2: oklch(66% 0.02 72);
-  --color-accent: oklch(45% 0.18 262); --color-accent-ink: oklch(97% 0.012 82); --color-focus: oklch(50% 0.18 262);
+  --color-paper: oklch(97.6% 0.005 240); --color-paper-2: oklch(94.2% 0.01 245); --color-paper-3: oklch(90% 0.014 248);
+  --color-ink: oklch(19% 0.025 262); --color-ink-2: oklch(31% 0.025 262); --color-muted: oklch(47% 0.02 260);
+  --color-rule: oklch(83% 0.012 250); --color-rule-2: oklch(67% 0.016 255);
+  --color-accent: oklch(45% 0.18 262); --color-accent-ink: oklch(97.6% 0.005 240); --color-focus: oklch(50% 0.18 262);
   --color-guide: oklch(55% 0.16 262 / 0.5);
   --font-display: "Source Serif 4", ui-serif, Georgia, serif; --font-body: "Geist", ui-sans-serif, system-ui, sans-serif;
   --font-outlier: "Geist Mono", ui-monospace, monospace;

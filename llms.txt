@@ -11,7 +11,7 @@ This file is a brief for an agent that reads this site for someone. It has the f
 
 ## Pages
 
-- [Home page as Markdown](https://kvishalv.com/index.md): the full brief, with roles by year, beliefs with their source essays, and a table of claims and proof
+- [Home page as Markdown](https://kvishalv.com/index.md): roles by year, the limits example, and a table of claims and proof
 - [Essays](https://kvishalv.com/writing/): essays on leading teams with AI, agents in production, and agents that handle money
 
 ## Proof
@@ -22,13 +22,6 @@ This file is a brief for an agent that reads this site for someone. It has the f
 - [Merged pull requests in microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer/pulls?q=is%3Apr+author%3Akvishalv+is%3Amerged): fixes to cost accounting and model pricing for coding agents
 - [Merged pull requests in google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model/pulls?q=is%3Apr+author%3Akvishalv+is%3Amerged): fixes to how it checks package manifests
 - [Merged pull requests in algorithmicsuperintelligence/openevolve](https://github.com/algorithmicsuperintelligence/openevolve/pulls?q=is%3Apr+author%3Akvishalv+is%3Amerged): changes to how it counts and reports token usage
-
-## Source essays for his beliefs
-
-- [Agents Need the Brief You Write for a New Engineer](https://vishalsarchive.substack.com/p/agents-need-the-brief-you-write-for)
-- [What Stays When You Leave the Room](https://vishalsarchive.substack.com/p/what-stays-when-you-leave-the-room)
-- [Before You Let an Agent Touch Money](https://vishalsarchive.substack.com/p/before-you-let-an-agent-touch-money)
-- [Human-in-the-Loop Is a Queueing Problem](https://vishalsarchive.substack.com/p/human-in-the-loop-is-a-queueing-problem)
 
 ## Contact
 
