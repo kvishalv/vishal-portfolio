@@ -3,10 +3,12 @@
 Personal site for Vishal Kannankara. Plain HTML, CSS, and a little vanilla JavaScript. No build step, no framework, no dependencies — designed to host as static files on Cloudflare Pages.
 
 ```
-index.html      → all content, one page
+index.html      → home page, written as a four-part brief
+writing/        → essays page, with its own CSS; add new Substack essays here by hand
+llms.txt        → brief for AI agents; keep it in step with index.html
 404.html        → page for unknown paths (Cloudflare Pages returns it with status 404)
-styles.css      → design system (light + dark, responsive)
-script.js       → terminal, mobile nav, active-section nav, scroll reveals
+styles.css      → home page and 404 styles
+script.js       → the refund drawing in part 3; `node script.js` runs its self-check
 favicon.svg     → monogram favicon
 robots.txt      → crawl rules, AI crawler rules and Content-Signal preferences
 sitemap.xml     → canonical URL list (update <lastmod> when content changes)
