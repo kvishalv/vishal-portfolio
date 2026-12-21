@@ -18,6 +18,7 @@ This file is a brief for an agent that reads this site for someone. It has the f
 
 - [manager-operating-system](https://github.com/kvishalv/manager-operating-system): templates for 1:1s, feedback, planning and managing up, including teams that work with AI agents
 - [cursor-skills-for-teams](https://github.com/kvishalv/cursor-skills-for-teams): a playbook for rolling out AI coding tools across an engineering team
+- [Payment agent demo](https://payment-agent-reliability-harness.kvishalv.workers.dev): an agent investigates synthetic payment incidents and a person approves any action that moves money ([code](https://github.com/kvishalv/payment-agent-reliability-harness))
 - [Merged pull requests in microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer/pulls?q=is%3Apr+author%3Akvishalv+is%3Amerged): fixes to cost accounting and model pricing for coding agents
 - [Merged pull requests in google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model/pulls?q=is%3Apr+author%3Akvishalv+is%3Amerged): fixes to how it checks package manifests
 - [Merged pull requests in algorithmicsuperintelligence/openevolve](https://github.com/algorithmicsuperintelligence/openevolve/pulls?q=is%3Apr+author%3Akvishalv+is%3Amerged): changes to how it counts and reports token usage

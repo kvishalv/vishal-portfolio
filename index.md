@@ -72,6 +72,7 @@ A page about a person has the same problem. So each claim below has a link you c
 | --- | --- |
 | I wrote down the templates I use for 1:1s, feedback, planning and managing up, including for teams that work with AI agents. | [manager-operating-system](https://github.com/kvishalv/manager-operating-system) |
 | I wrote a playbook for rolling out AI coding tools across an engineering team. | [cursor-skills-for-teams](https://github.com/kvishalv/cursor-skills-for-teams) |
+| I built a demo in which an agent investigates payment incidents, and a person approves any action that moves money. All of its data is synthetic. | [Live demo](https://payment-agent-reliability-harness.kvishalv.workers.dev) and [code](https://github.com/kvishalv/payment-agent-reliability-harness) |
 | Microsoft's TokenEconomizer has merged my fixes to cost accounting and model pricing for coding agents. | [Merged pull requests](https://github.com/microsoft/TokenEconomizer/pulls?q=is%3Apr+author%3Akvishalv+is%3Amerged) |
 | Google's elephant-goldfish-model has merged my fixes to how it checks package manifests. | [Merged pull requests](https://github.com/google/elephant-goldfish-model/pulls?q=is%3Apr+author%3Akvishalv+is%3Amerged) |
 | OpenEvolve has merged my changes to how it counts and reports token usage. | [Merged pull requests](https://github.com/algorithmicsuperintelligence/openevolve/pulls?q=is%3Apr+author%3Akvishalv+is%3Amerged) |
